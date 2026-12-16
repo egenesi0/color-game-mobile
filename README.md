@@ -96,3 +96,7 @@ cd android && ./gradlew assembleGithubDebug    # or assemblePlayDebug; needs AND
 ~/Android/Sdk/emulator/emulator -avd sudoku_api36 -gpu host   # -gpu host: default GPU mode crashes on Wayland
 adb install -r app/build/outputs/apk/github/debug/app-github-debug.apk
 ```
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
