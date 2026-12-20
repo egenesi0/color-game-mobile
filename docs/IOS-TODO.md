@@ -1,5 +1,7 @@
 # iOS: what's needed to continue
 
+Signed App Store builds now run in CI: see [`IOS-RELEASE.md`](IOS-RELEASE.md).
+
 Everything for iOS is already in the repo (`ios/` project, plugins, `native/bridge.js`),
 but it has **never been built or run**: iOS builds need macOS + Xcode, and this
 project is developed on Linux. The CI Simulator build (Phase 6) proves it compiles;

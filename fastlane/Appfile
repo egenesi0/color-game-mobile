@@ -1,0 +1,2 @@
+app_identifier("com.egenesio.colorgame")
+team_id(ENV["APPLE_TEAM_ID"])

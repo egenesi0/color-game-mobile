@@ -1,0 +1,6 @@
+# Signing certificate and App Store profile, encrypted (MATCH_PASSWORD) in a
+# separate private repo. MATCH_GIT_BASIC_AUTHORIZATION gives CI access to it.
+git_url(ENV["MATCH_GIT_URL"])
+storage_mode("git")
+type("appstore")
+app_identifier(["com.egenesio.colorgame"])

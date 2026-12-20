@@ -33,3 +33,11 @@ keystore.properties
 .idea/
 .vscode/
 .claude/
+
+# fastlane (iOS releases)
+/build/
+fastlane/report.xml
+fastlane/README.md
+fastlane/test_output/
+.bundle/
+vendor/bundle/
